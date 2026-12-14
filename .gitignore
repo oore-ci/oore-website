@@ -2,3 +2,5 @@ dist
 .astro
 public/install
 public/uninstall
+
+node_modules/
