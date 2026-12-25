@@ -365,7 +365,7 @@ const structuredData = {
 
         <nav
           id="site-nav"
-          class="nav-panel absolute inset-x-4 top-18 flex-col gap-1 rounded-xl bg-popover p-2 text-sm shadow-xl ring-1 ring-foreground/10 md:static md:ml-auto md:flex md:flex-row md:items-center md:bg-transparent md:p-0 md:shadow-none md:ring-0"
+          class="nav-panel absolute inset-x-4 top-18 flex-col data-[open=true]:flex gap-1 rounded-xl bg-popover p-2 text-sm shadow-xl ring-1 ring-foreground/10 md:static md:ml-auto md:flex md:flex-row md:items-center md:bg-transparent md:p-0 md:shadow-none md:ring-0"
           aria-label="Primary"
           data-open="false"
         >
@@ -1023,7 +1023,11 @@ oore install</code></pre>
       themeButton?.addEventListener('click', () => {
         const dark = !root.classList.contains('dark')
         root.classList.toggle('dark', dark)
-        localStorage.setItem('oore-site-theme', dark ? 'dark' : 'light')
+        try {
+          localStorage.setItem('oore-site-theme', dark ? 'dark' : 'light')
+        } catch {
+          // Storage is blocked: the choice lasts until the page closes.
+        }
         renderTheme()
       })
 
