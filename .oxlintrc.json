@@ -21,16 +21,7 @@
     ".pi/**",
     ".roo/**",
     ".windsurf/**",
-    "**/.nx/**",
-    "**/.svelte-kit/**",
-    "**/build/**",
-    "**/coverage/**",
-    "**/dist/**",
-    "**/snap/**",
-    "**/vite.config.*.timestamp-*.*",
-    "**/tools/oxlint/anti-slop/**",
-    "**/generated/**",
-    "**/routeTree.gen.ts"
+    "**/dist/**"
   ],
   "jsPlugins": ["oxlint-tailwindcss"],
   "settings": {

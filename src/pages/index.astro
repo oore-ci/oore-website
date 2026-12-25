@@ -1071,12 +1071,9 @@ oore install</code></pre>
         }, 1600)
       })
 
-      function readNumber(id: string, fallback: number) {
+      function readNumber(id: string) {
         const input = document.getElementById(id)
-        if (!(input instanceof HTMLInputElement)) return fallback
-        const value = input.valueAsNumber
-        if (input.value.trim() === '') return 0
-        return Number.isFinite(value) ? Math.max(0, value) : fallback
+        return (input instanceof HTMLInputElement && input.valueAsNumber) || 0
       }
 
       function setText(id: string, text: string) {
@@ -1086,19 +1083,10 @@ oore install</code></pre>
 
       function renderCost() {
         const estimate = estimateCost({
-          buildsPerDay: readNumber(
-            'builds-per-day',
-            DEFAULT_COST_INPUT.buildsPerDay,
-          ),
-          minutesPerBuild: readNumber(
-            'minutes-per-build',
-            DEFAULT_COST_INPUT.minutesPerBuild,
-          ),
-          daysPerMonth: readNumber(
-            'days-per-month',
-            DEFAULT_COST_INPUT.daysPerMonth,
-          ),
-          macPrice: readNumber('mac-price', DEFAULT_COST_INPUT.macPrice),
+          buildsPerDay: readNumber('builds-per-day'),
+          minutesPerBuild: readNumber('minutes-per-build'),
+          daysPerMonth: readNumber('days-per-month'),
+          macPrice: readNumber('mac-price'),
         })
         setText('cost-minutes', estimate.minutes.toLocaleString('en-US'))
         setText('cost-payback', formatPayback(estimate.paybackMonths))

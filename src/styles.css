@@ -1,6 +1,4 @@
 @import 'tailwindcss';
-@import 'tw-animate-css';
-@import 'shadcn/tailwind.css';
 @import '@fontsource-variable/dm-sans';
 
 @custom-variant dark (&:is(.dark *));
@@ -152,19 +150,7 @@
   background: var(--muted);
 }
 
-@media (min-width: 768px) {
-  @layer components {
-    .nav-panel[data-open='false'] {
-      display: flex;
-    }
-  }
-}
-
 @media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
-  }
-
   *,
   *::before,
   *::after {
