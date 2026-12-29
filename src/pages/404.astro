@@ -1,0 +1,45 @@
+---
+import { buttonVariants } from '@/components/ui/button'
+import '@/styles.css'
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Page not found | Oore</title>
+    <meta name="robots" content="noindex" />
+    <link rel="icon" type="image/svg+xml" href="/logo.svg" />
+    <script is:inline>
+      try {
+        const theme = localStorage.getItem('oore-site-theme')
+        document.documentElement.classList.toggle(
+          'dark',
+          theme === 'dark' ||
+            (!theme && matchMedia('(prefers-color-scheme: dark)').matches),
+        )
+      } catch {}
+    </script>
+  </head>
+  <body>
+    <main
+      class="site-shell flex min-h-svh flex-col items-start justify-center gap-6"
+    >
+      <h1 class="text-3xl font-semibold tracking-tight sm:text-4xl">
+        Page not found
+      </h1>
+      <p class="text-muted-foreground">There is nothing at this address.</p>
+      <div class="flex flex-wrap gap-3">
+        <a class={buttonVariants()} href="/">Go to oore.build</a>
+        <a
+          class={buttonVariants({
+            variant: 'outline',
+            className: 'site-outline-action',
+          })}
+          href="https://docs.oore.build">Read the docs</a
+        >
+      </div>
+    </main>
+  </body>
+</html>

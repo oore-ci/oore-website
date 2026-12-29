@@ -6,6 +6,8 @@ test('ships the landing page and its local assets', async () => {
   expect(page).toContain('https://oore.build/install')
   for (const path of [
     'index.md',
+    // Without this file Pages answers any unknown path with the home page.
+    '404.html',
     'logo.svg',
     'og-image.png',
     'media/oore-intro.mp4',
