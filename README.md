@@ -9,8 +9,8 @@ Use Node 24 and Bun 1.4.4. Run `bun install --frozen-lockfile`, then
 
 ## Publishing
 
-Merge to `main`. Once CI passes, the change is live on oore.build within
-about ten minutes. No Oore release is needed. The **Publish sites** workflow
+Merge to `main`. Once CI passes, the change is live on oore.build a few
+minutes later. No Oore release is needed. The **Publish sites** workflow
 in [oore-ci/oore](https://github.com/oore-ci/oore) builds the newest validated
 commit, adds the Pages worker, headers and the current installer scripts,
 and deploys it. Dispatch that workflow to publish at once. To take a change
