@@ -8,7 +8,7 @@ test('ships the landing page and its local assets', async () => {
     'index.md',
     'logo.svg',
     'og-image.png',
-    'media/oore-tour.mp4',
+    'media/oore-intro.mp4',
     'product/demo-dashboard.png',
   ]) {
     expect(existsSync('dist/' + path)).toBe(true)
