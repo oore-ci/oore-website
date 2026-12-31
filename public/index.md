@@ -69,4 +69,4 @@ oore install
 
 Needs a Mac with admin access, Xcode and Flutter. Alpha means APIs, config formats and CLI flags can still change in 0.1.x.
 
-[Installation guide](https://docs.oore.build/start/install) · [Known limitations](https://docs.oore.build/reference/known-limitations) · [GitHub](https://github.com/oore-ci/oore.build)
+[Installation guide](https://docs.oore.build/start/install) · [Known limitations](https://docs.oore.build/reference/known-limitations) · [GitHub](https://github.com/karyalabs/oore)

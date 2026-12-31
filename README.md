@@ -1,7 +1,7 @@
 # Oore website
 
 Astro source for [oore.build](https://oore.build). Extracted from
-[apps/site at 7f6a7162](https://github.com/oore-ci/oore/tree/7f6a7162/apps/site)
+[apps/site at 7f6a7162](https://github.com/karyalabs/oore/tree/7f6a7162/apps/site)
 with Git subtree history. The original tree ends at 0fde1f34.
 
 Use Node 24 and Bun 1.4.4. Run `bun install --frozen-lockfile`, then
@@ -11,7 +11,7 @@ Use Node 24 and Bun 1.4.4. Run `bun install --frozen-lockfile`, then
 
 Merge to `main`. Once CI passes, the change is live on oore.build within
 about ten minutes. No Oore release is needed. The **Publish sites** workflow
-in [oore-ci/oore](https://github.com/oore-ci/oore) builds the newest validated
+in [karyalabs/oore](https://github.com/karyalabs/oore) builds the newest validated
 commit, adds the Pages worker, headers and the current installer scripts,
 and deploys it. Dispatch that workflow to publish at once. To take a change
 back, revert it on `main`. Never deploy this output directly to the
